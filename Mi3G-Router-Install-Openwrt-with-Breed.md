@@ -1,6 +1,6 @@
 **Mi3G Router Install Openwrt**
 
-Breed Image Maker for Xiaomi Mi WiFi R3G
+Breed Image Maker for Xiaomi Mi WiFi R3G ( 
 
 This is a Linux shell script to create Breed-compatible OpenWrt images for Xiaomi Mi WiFi router 3G.
 
@@ -28,9 +28,18 @@ openwrt_for_breed.bin successfully created.
 
     You should be able to access the Breed web interface. It is in Chinese so follow the screenshots.
 
+<img width="1030" height="655" alt="image" src="https://github.com/user-attachments/assets/95558933-51d7-4d83-a00c-72e485ee0ccc" />
+
+
     Select the sixth button on the left menu. You should be located at http://192.168.1.1/envedit.html. I flash OpenWrt to the second partition so type autoboot.command and boot flash 0x600000 here if you would like to do the same.
 
+<img width="1030" height="655" alt="image" src="https://github.com/user-attachments/assets/35be6d11-3da6-408e-828b-963272eb1cde" />
+
+
     Select the second menu button. You should be located at http://192.168.1.1/upgrade.html now. Select the built firmware file openwrt_for_breed.bin on the second row of the form, select the second partition from the dropdown menu on the fourth row, then press the last button on the bottom of the form to start flashing.
+
+<img width="1030" height="655" alt="image" src="https://github.com/user-attachments/assets/acb0b003-8d74-411a-a7d0-2e1e5caaa9aa" />
+
 
     Wait for the progress bar to complete, the router should reboot automatically.
 
