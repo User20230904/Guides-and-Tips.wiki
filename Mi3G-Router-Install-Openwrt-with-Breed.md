@@ -12,7 +12,7 @@ With this script, flashing your router with the new firmware is as easy as 1-2-3
 
     Download the [official R3G OpenWrt](https://openwrt.org/toh/xiaomi/mir3g) kernel1.bin and rootfs0.bin images.
 
-    Run the script to create the Breed image:
+    Run the script to create the Breed image: [make_mir3g_breed_image.sh](https://github.com/user-attachments/files/24361651/make_mir3g_breed_image.sh)
 
 ❯ ./make_mir3g_breed_image.sh openwrt-19.07.4-ramips-mt7621-xiaomi_mir3g-squashfs-kernel1.bin openwrt-19.07.4-ramips-mt7621-xiaomi_mir3g-squashfs-rootfs0.bin
 
@@ -21,7 +21,8 @@ openwrt_for_breed.bin successfully created.
     Boot into Breed and flash the new image:
 
     Power off your router. Look for a pinhole on the back, power the router on while pressing and holding the button inside the pinhole.
-[make_mir3g_breed_image.sh](https://github.com/user-attachments/files/24361651/make_mir3g_breed_image.sh)
+
+
 
     Release the button when you see the orange/yellow light blinking.
 
