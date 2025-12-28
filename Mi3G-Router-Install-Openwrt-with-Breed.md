@@ -1,6 +1,8 @@
-**Mi3G Router Install Openwrt**
+**Mi3G **
 
-Breed Image Maker for Xiaomi Mi WiFi R3G ( 
+First you need to convert the original files to fit on breed bootloader: 
+
+Breed Image Maker for Xiaomi Mi WiFi R3G ( https://github.com/eg15/mir3g-breed-image-maker)
 
 This is a Linux shell script to create Breed-compatible OpenWrt images for Xiaomi Mi WiFi router 3G.
 
@@ -19,6 +21,7 @@ openwrt_for_breed.bin successfully created.
     Boot into Breed and flash the new image:
 
     Power off your router. Look for a pinhole on the back, power the router on while pressing and holding the button inside the pinhole.
+[make_mir3g_breed_image.sh](https://github.com/user-attachments/files/24361651/make_mir3g_breed_image.sh)
 
     Release the button when you see the orange/yellow light blinking.
 
