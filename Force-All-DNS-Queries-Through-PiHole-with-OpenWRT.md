@@ -5,8 +5,10 @@ I’ve used PiHole running on a Raspberry Pi 3 Model B as a private DNS server f
 
 A recent LabZilla post, [Your Smart TV is probably ignoring your PiHole](https://labzilla.io/blog/force-dns-pihole), reminded me that a device on the local network is under no obligation to use the DNS server that is advertised by the network router. The post was specifically about “Smart” TVs bypassing the PiHole DNS by using a hardcoded DNS server such as 1.1.1.1 or 8.8.8.8, and described a solution to intercept and redirect this traffic to the PiHole using a pfSense router.
 
+
 My TV is air-gapped—it is not connected via Ethernet and has had its [Wi-Fi module lobotomized](https://jeff.vtkellers.com/posts/technology/disabling-wi-fi-in-the-lg-b9-65-inch-4k-smart-oled-tv/), but I still have other potentially malicious devices on the local network that may be circumventing the PiHole DNS (a Chromecast and a Windows laptop). My router is also running OpenWRT, not pfSense, so I needed to do a little tinkering to apply the technique described in the LabZilla post.
-[Intercept and Redirect DNS Queries](https://jeff.vtkellers.com/posts/technology/force-all-dns-queries-through-pihole-with-openwrt/#intercept-and-redirect-dns-queries)
+
+
 
 DNS requests are typically made on port 53, so the main idea here is two-fold:
 
@@ -14,7 +16,7 @@ DNS requests are typically made on port 53, so the main idea here is two-fold:
     Create a NAT rule that rewrites the source of the DNS response (the PiHole) to match the intended source (the hardcoded DNS)
 
 The second item is important. If a software client makes a DNS request to 1.1.1.1 but gets a response from some other IP address, it will complain. We want the PiHole to masquerade as the DNS server that the client was trying to reach.
-[Port Forward Rule](https://jeff.vtkellers.com/posts/technology/force-all-dns-queries-through-pihole-with-openwrt/#port-forward-rule)
+
 
 On the OpenWRT router under Network > Firewall > Port Forwards, I added the following rule:
 
@@ -32,6 +34,10 @@ Under the Advanced Settings of the new port forward rule I added:
     Source IP address: !192.168.1.101
 
 Which indicates that this rule should apply to all devices on lan except the PiHole.
+
+
+<img width="957" height="399" alt="image" src="https://github.com/user-attachments/assets/0a608cc8-abec-426d-8891-bb81334b200e" />
+
 
 Port Forward Summary Port forward overview
 
