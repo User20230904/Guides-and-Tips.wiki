@@ -43,12 +43,20 @@ Port Forward Summary Port forward overview
 
 General Settings Port forward general settings
 
+<img width="906" height="547" alt="image" src="https://github.com/user-attachments/assets/aa19e5fe-3f4c-446d-942e-99327554891c" />
+
 Advanced Settings Port forward advanced settings
+<img width="904" height="827" alt="image" src="https://github.com/user-attachments/assets/d57dddc1-972a-4094-b663-7dad5c45cc5b" />
+
+
 
 We can stop here and test the new port forward rule by creating a fake DNS record in the PiHole under Local DNS > DNS Records:
 
     Domain: piholetest.example.com
     IP: 10.0.1.1
+
+<img width="633" height="241" alt="image" src="https://github.com/user-attachments/assets/a602af24-54ef-4b0d-8636-6cfe1d02a0ff" />
+
 
 This is a website that does not exist and a DNS query will only return 10.0.1.1 if it is fulfilled by the PiHole.
 
@@ -77,10 +85,17 @@ This rules makes it so any traffic originating on lan that ultimately goes to th
 
 NAT Rule Summary NAT rule overview
 
+<img width="955" height="433" alt="image" src="https://github.com/user-attachments/assets/aed46d8a-c32e-48e7-8232-53a0bb404680" />
+
+
 General Settings NAT rule general settings
-[Testing](https://jeff.vtkellers.com/posts/technology/force-all-dns-queries-through-pihole-with-openwrt/#testing)
+<img width="906" height="707" alt="image" src="https://github.com/user-attachments/assets/710985fd-e96a-4878-a534-29fafb98b666" />
+
+
 
 The dig command from before now correctly returns 10.0.1.1, and it appears as though the response is coming from 1.1.1.1 enough though it is actually coming from 192.168.1.101. Success!
+
+
 
 dig piholetest.example.com @1.1.1.1
 
