@@ -118,8 +118,6 @@ piholetest.example.com.	2	IN	A	10.0.1.1
 ;; WHEN: Tue Dec 15 22:25:18 EST 2020
 ;; MSG SIZE  rcvd: 67
 
-[Final Thoughts](https://jeff.vtkellers.com/posts/technology/force-all-dns-queries-through-pihole-with-openwrt/#final-thoughts)
-
 With these OpenWRT configurations, all DNS queries on port 53—even hardcoded ones—are intercepted and redirected to the PiHole and the offending device is none the wiser about what server is actually fulfilling the request. This means that the PiHole’s block lists can be applied to all devices—even the sneaky ones—which thwarts ads/tracking, decreasing data usage. Something that is all too important in an age of ever restrictive ISP data caps.
 
 However, a malicious device on the local network could still get its DNS queries out through the firewall if the hardcoded DNS server is running on a port other than port 53. As far as I know, there’s not much that can be done about this that doesn’t involve sniffing every packet that attempts to leave the network out to the Internet.
