@@ -1,7 +1,7 @@
 On this one we expect you already have pihole installed.
 
 
-Install Knot Resolver
+### Install Knot Resolver
 
 On Raspberry Pi OS (Raspbian), Knot Resolver is available in the official repositories.
 
@@ -15,7 +15,7 @@ On Raspberry Pi OS (Raspbian), Knot Resolver is available in the official reposi
 
     sudo apt install knot-resolver dns-root-data
 
-2. Configure the Port (The "Conflict" Fix)
+### 2. Configure the Port (The "Conflict" Fix)
 
 By default, Knot Resolver wants to use port 53. Your Pi-hole is already using port 53. We need to tell Knot to use 5335 instead.
 
@@ -42,7 +42,7 @@ By default, Knot Resolver wants to use port 53. Your Pi-hole is already using po
 
     Save and Exit: Press Ctrl+O, then Enter, then Ctrl+X.
 
-3. Start the Service
+### 3. Start the Service
 
 Knot Resolver uses "instances." We need to enable instance number 1.
 
@@ -58,7 +58,7 @@ Knot Resolver uses "instances." We need to enable instance number 1.
 
     You should see a green "active (running)" message.
 
-4. Test the Recursive Resolution
+### 4. Test the Recursive Resolution
 
 Before we tell Pi-hole to use it, let's make sure Knot can actually "talk" to the internet's root servers.
 
@@ -69,9 +69,9 @@ dig @127.0.0.1 -p 5335 google.com
 
     What to look for: In the output, you should see status: NOERROR and an ANSWER SECTION. If you see that, Knot is successfully browsing the root servers for you!
 
-5. Connect Pi-hole to Knot Resolver
+### 5. Connect Pi-hole to Knot Resolver
 
-Now we point the "brain" (Pi-hole) to the "worker" (Knot).
+# # ### Now we point the "brain" (Pi-hole) to the "worker" (Knot).
 
     Open your Pi-hole web interface.
 
@@ -98,7 +98,7 @@ Instead of asking Google "Where is reddit.com?", your Pi now does this:
 It’s private, and you are no longer dependent on a single big-tech DNS provider.
 
 
-Verification of DNSSEC
+### Verification of DNSSEC
 
 Since Knot handles DNSSEC out of the box, you just need to make sure it has the "Root Key" (the master key for the internet).
 
@@ -119,7 +119,7 @@ On Raspbian, this is usually handled by the dns-root-data package we installed e
 
 
 
-So quick recap :
+### So quick recap :
 
 Fix the Working Directory
 
@@ -140,7 +140,7 @@ hints.root_file('/var/lib/knot-resolver/root.hints')
 trust_anchors.add_file('/usr/share/dns/root.key', true)
 cache.size = 100 * MB
 
-2. Clean up the Permissions
+### 2. Clean up the Permissions
 
 Since it tried to start in /home/admin, it might have created some "junk" files with the wrong owners. Let's reset the correct folder:
 Bash
@@ -177,7 +177,7 @@ dig @127.0.0.1 -p 5335 google.com
 
 
 
-Updating automatically root hints :
+### Updating automatically root hints :
 
 1. Create the Update Script
 
