@@ -231,3 +231,6 @@ You can manually run your new script right now to make sure there are no errors:
 Bash
 
 sudo /usr/local/bin/update-knot-hints.sh
+
+
+Test the resolution : dig @127.0.0.1 -p 5335 google.com
