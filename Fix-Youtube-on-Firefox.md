@@ -33,5 +33,3 @@ gfx.webrender.layer-compositor - set it to true,
 media.wmf.zero-copy-nv12-textures-force-enabled - set it to true, See the warning description above. Turn it off if video stuttering.
 media.av1.enabled - set to false (optional).
 
-update 27.11.2025, Based on the request for these changes, I used my chatgpt skills to show how it could look in our dreams.
-r/firefox - Firefox is getting ready to make YouTube fast again. You can try it now.
