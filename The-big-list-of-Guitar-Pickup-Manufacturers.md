@@ -1,115 +1,98 @@
 # 🌍 The Complete World Winders Master Database
 
-This list contains every winder from the directory, including active boutiques, major commercial brands, and retired legends, with all preserved hyperlinks.
+<a name="top"></a>
 
----
-
-### 💰 Price Rating Legend
-(Based on a full set of 3 Single Coils)
+### 💰 Price Rating Key
 * ★ `$30-60` | ★★ `$60-100` | ★★★ `$101-200` | ★★★★ `$201-300` | ★★★★★ `$301-400` | ★★★★★★ `$400+`
-* 🏆 = **Holy Grail Winder** (Certified elite craftsmanship and high demand)
+* 🏆 = **Holy Grail Status** (Elite craftsmanship and highest demand)
 
 ---
 
 ### 🏬 Major Commercial Winders
-| Brand | Origin | Rating | Notes |
-| :--- | :--- | :--- | :--- |
-| [**Seymour Duncan**](https://www.seymourduncan.com/) | 🇺🇸 | ★★★★ | The world standard for replacement pickups. |
-| [**Dimarzio**](https://www.dimarzio.com/) | 🇺🇸 | ★★★★ | High-output innovators and rock specialists. |
-| [**Fender**](https://eu.fender.com/collections/pickups) | 🇺🇸/🇲🇽 | ★★ / ★★★★ | Official Fender in-house historical winds. |
-| [**Gibson**](https://www.gibson.com/en-US/pickupshop) | 🇺🇸 | ★★★★ | Official Gibson Humbuckers and P90s. |
-| [**EMG**](https://www.emgpickups.com/) | 🇺🇸 | ★★★★ | The industry leader in active pickup technology. |
-| [**Bare Knuckle**](https://www.bareknucklepickups.co.uk/) | 🇬🇧 | ★★★★★ | UK-based boutique that became a global giant. |
-| [**Lace Music**](https://lacemusic.com/) | 🇺🇸 | ★★★ | Unique "Sensor" noiseless technology. |
-| [**Lollar Pickups**](https://www.lollarguitars.com/) | 🇺🇸 | ★★★★★ | Famous for P-90s and Imperial Humbuckers. |
-| [**Fishman**](https://www.fishman.com/product-type-electric-pickups/) | 🇺🇸 | ★★★★ | Multi-voice "Fluence" active technology. |
-| [**Suhr**](https://www.suhr.com/) | 🇺🇸 | ★★★★☆ | Modern performance precision winds. |
+| Brand | Link | Origin | Rating | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **Seymour Duncan** | [Site](https://www.seymourduncan.com/) | 🇺🇸 USA | ★★★★ | Most known winder with maintained integrity. |
+| **Dimarzio** | [Site](https://www.dimarzio.com/) | 🇺🇸 USA | ★★★★ | Profiled within rock; quality at affordable prices. |
+| **Fender** | [Site](https://eu.fender.com/collections/pickups) | 🇺🇸/🇲🇽 USA/MEX | ★★/★★★★ | In-house pickups since the 50s. |
+| **Gibson** | [Site](https://www.gibson.com/en-US/pickupshop) | 🇺🇸 USA | ★★★★ | Official Gibson Humbuckers and LP sets. |
+| **EMG** | [Site](https://www.emgpickups.com/) | 🇺🇸 USA | ★★★★ | Famous for active pickups since 1975. |
+| **Bare Knuckle** | [Site](https://www.bareknucklepickups.co.uk/) | 🇬🇧 UK | ★★★★★ | UK boutique gone huge; ships worldwide. |
+| **Lace Music** | [Site](https://lacemusic.com/) | 🇺🇸 USA | ★★★ | Noiseless pickups; stock on 80s/90s Fenders. |
+| **Lollar Pickups** | [Site](https://www.lollarguitars.com/) | 🇺🇸 USA | ★★★★★ | Famous for P-90s and Imperial Humbuckers. |
+| **Fishman** | [Site](https://www.fishman.com/product-type-electric-pickups/) | 🇺🇸 USA | ★★★★ | Known for acoustic systems and Fluence models. |
+| **Suhr** | [Site](https://www.suhr.com/) | 🇺🇸 USA | ★★★★☆ | John Suhr’s high-performance precision winds. |
 
 ---
 
-### 💎 High-End Popular Boutique (Elite)
-| Brand | Origin | Rating | Notes |
-| :--- | :--- | :--- | :--- |
-| [**Don Mare**](http://www.buckcannon.com/) | 🇺🇸 | ★★★★★ 🏆 | 50s Tele & Strat Specialist (Semi-Retired). |
-| [**Ron Ellis**](https://www.ronellispickups.com/) | 🇺🇸 | ★★★★★★ 🏆 | Lab-tested precision; extreme demand. |
-| [**Tom Holmes Co.**](http://www.tomholmescompany.com/) | 🇺🇸 | ★★★★★ 🏆 | Nashville legend; esteemed PAF maker. |
-| [**J.M Rolph**](http://www.jmrolph.com/) | 🇺🇸 | ★★★★ | Top-grade vintage accuracy. |
-| [**Kinman Pickups**](https://www.kinman.com) | 🇦🇺/🇵🇭 | ★★★★★ | King of noiseless/hum-free technology. |
-| [**O.C Duff**](https://ocduffpickups.com/) | 🇺🇸 | ★★★★ | 20-year veteran of single-coil winding. |
-| [**Cream T Pickups**](https://www.creamtcustomshop.com/) | 🇬🇧 | ★★★★★ | ZZ Top and Jeff Beck association. |
-| [**Lindy Fralin**](https://www.fralinpickups.com/) | 🇺🇸 | ★★★★☆ | Highly respected; top-tier service. |
-| [**TV Jones**](https://tvjones.com/guitar-pickups/) | 🇺🇸 | ★★★★ | The definitive source for Filter'Trons. |
-| [**Van Zandt Pickups**](https://vanzandtpickups.com/) | 🇺🇸 | ★★★★ | Texas-based blues and vintage specialists. |
-| [**Throbak**](https://www.throbak.com/) | 🇺🇸 | ★★★★★★ | Museum-grade vintage replica machinery. |
-| [**Curtis Novak**](https://www.curtisnovak.com/) | 🇺🇸 | ★★★★ | Massive range including rare offset styles. |
+### 💎 High-End Boutique (Elite)
+| Brand | Link | Origin | Rating | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **Don Mare** | [Site](http://www.buckcannon.com/) | 🇺🇸 USA | ★★★★★ 🏆 | 50s Tele/Strat specialist; Semi-Retired. |
+| **Ron Ellis** | [Site](https://www.ronellispickups.com/) | 🇺🇸 USA | ★★★★★★ 🏆 | Lab-tested precision; highest demand. |
+| **Tom Holmes Co.** | [Site](http://www.tomholmescompany.com/) | 🇺🇸 USA | ★★★★★ 🏆 | Nashville legend; esteemed PAF winder. |
+| **J.M Rolph** | [Site](http://www.jmrolph.com/) | 🇺🇸 USA | ★★★★ | Top grade vintage-correct winds. |
+| **Kinman Pickups** | [Site](https://www.kinman.com) | 🇦🇺/🇵🇭 AUS/PHI | ★★★★★ | King of Noise and Hum-free PU’s. |
+| **O.C Duff** | [Site](https://ocduffpickups.com/) | 🇺🇸 USA | ★★★★ | Owen Duffy; 20 years of single-coil expertise. |
+| **Cream T** | [Site](https://www.creamtcustomshop.com/) | 🇬🇧 UK | ★★★★★ | ZZ Top/Beck association; originated in Norway. |
+| **Lindy Fralin** | [Site](https://www.fralinpickups.com/) | 🇺🇸 USA | ★★★★☆ | Highly respected and knowledgeable service. |
+| **TV Jones** | [Site](https://tvjones.com/guitar-pickups/) | 🇺🇸 USA | ★★★★ | World famous Filter'Tron maker. |
+| **Van Zandt** | [Site](https://vanzandtpickups.com/) | 🇺🇸 USA | ★★★★ | Texas-based; continuing W.L. Van Zandt’s legacy. |
+| **Throbak** | [Site](https://www.throbak.com/) | 🇺🇸 USA | ★★★★★★ | Museum-grade vintage replica parts/sets. |
+| **Curtis Novak** | [Site](https://www.curtisnovak.com/) | 🇺🇸 USA | ★★★★ | Wide range including rare Mosrite/offsets. |
 
 ---
 
-### 🛠️ Independent & Specialized Winders
-| Brand | Link | Rating | Notes |
-| :--- | :--- | :--- | :--- |
-| **8 Bomb Custom** | [Site](https://www.8bombcustom.com/pickups) | ★★★★★★ | Belarus-based high-end PAF clones. |
-| **Aero Instruments** | [Site](https://www.aeroinstrument.com/index.html) | — | Specialized in Bass guitar pickups. |
-| **Alan Entwistle** | [Site](https://entwistlepickups.com/) | — | Affordable but unique technical designs. |
-| **Alexander Pribora** | [Site](https://www.priborapickups.com/) | ★★ / ★★★★ | Relocated to Kazakhstan; high-value sets. |
-| **Alegree Pickups** | [Site](https://www.alegree.co.uk/pages/alegree-handwound-pickups) | ★★★ | British winder (Surrey); good selection. |
-| **Amalfitano** | [Site](https://amalfitanopickups.com/pickups.php) | ★★★★★ | Winds for celebrities; all types. |
-| **Amber Pickups** | [Site](https://www.amberpickups.com/) | ★★★★★★ | Wolfgang Damm (P94 inventor); German. |
-| **Angeltone** | [Site](https://www.angeltone.com/) | ★★★★☆ | Made on vintage winding machines. |
-| **Arcane Inc.** | [Site](https://www.arcaneinc.com/) | ★★★ | Los Angeles-based professional quality. |
-| **Armstrong Pickups** | [Site](https://www.armstrongpickups.com/) | ★★★ | Run by Dan Armstrong's son. |
-| **Artec Sounds** | [Site](https://www.artecsound.com/) | ★★ | Massive OEM supplier (Korea). |
-| **Arty's Custom** | [Site](https://www.artys-custom-guitars.com/) | ★★★★★ | Austrian vintage-correct small batches. |
-| **Azure Guitars** | [Site](https://www.azureguitars.com/) | ★★★★ | Icelandic winder living in Norway. |
-| **Benson Custom** | [Site](https://www.bensoncustom.com/) | ★★ | High-value economical hand-wounds. |
-| **BG Pickups** | [Site](https://www.bgpickups.net/) | ★★★★ | Colorado-based; fair prices. |
-| **Blackstock** | [Site](https://blackstockpickups.com/shop) | ★★★★ | Phillip McKnight's (YouTube) brand. |
-| **Dominger** | [Site](https://dominger-pickups.com/) | ★★★☆ | Rockin' boutique (Sold via Etsy). |
-| **Dragonfire** | [Site](https://dragonfirepickups.com/) | ★★ | Budget active-style passive specialists. |
-| **Doyle Coils** | [Site](https://www.doylecoils.com/) | ★★★★★★ | High-end humbucker and PAF clones. |
-| **Duneland Labs** | [Site](https://www.dunelandlabs.com/store) | ★★★★★ | Humbucker specialists for pro musicians. |
-| **Dylan Pickups** | [Site](https://dylantalkstone.com/) | ★★★★★ | "Dylan Talks Tone" YouTube designs. |
-| **Eternal Guitars** | [Site](https://www.eternal-guitars.com/pickups) | ★★★★★ | Luthier/winder with relicing options. |
-| **Euphony Pickups** | [Site](https://euphonypickups.com/) | ★★★★ | Polish winder; good relic work. |
-| **FatPups** | [Site](https://fatpups.com/) | ★★★ | Cheap selection for Strat/Tele. |
-| **Fleor / Oripure** | [Site](https://iknmusic.com/) | ★ / ★★ | Reliable Chinese budget house brands. |
-| **Fletcher Pickups** | [Site](https://www.fletcherpickups.co.uk/) | ★★★★ | Birmingham UK-based; median pricing. |
-| **Flametone** | [Site](https://www.flametone.com/) | ★★★★ | Italian-made pricey clones. |
-| **Fred Stuart** | [Site](https://stuartguitars.com/shop) | ★★★★★ | Master luthier and winder. |
-| **Fokin Pickups** | [Site](https://fokinpickups.com/) | ★★ | High-performance Russian winds. |
-| **Gas Pickups** | [Site](http://www.gaspickups.gr/) | ★★★★★ | Informative Greek boutique winder. |
-| **Gemini Pickups** | [Site](https://www.geminipickups.co.uk/) | ★★★★ | Wales-based since 2006. |
-| **General Vintage Tone**| [Site](https://generalvintagetone.com/) | ★★★ - ★★★★★★| Spanish; from affordable to extreme. |
-| **GFS Fetish** | [Site](https://www.guitarfetish.com/GFS-Guitar-Pickups_c_7.html) | ★ | The budget king of modding. |
-| **Good Land** | [Site](https://www.goodlandpickups.com/) | ★★★ | Affordable Wisconsin-made winds. |
-| **Good Tone** | [Site](https://goodtone-pickups.ch/de/) | ★★★★★ | Swiss-made precision. |
-| **Kloppmann** | [Site](https://www.kloppmann-electrics.com/en/) | ★★★★★★ | Elite German vintage correctness. |
-| **Kiyst Pickups** | [Site](https://www.kiyst.com/) | ★★ | Handwound sets under $100. |
-| **Lundgren** | [Site](https://lundgren.se/en/) | ★★★★ | Swedish high-end; industry legend. |
-| **Mojo Pickups** | [Site](https://www.mojopickups.co.uk/) | ★★★ - ★★★★★ | UK-based; NOS and vintage specialists. |
-| **Mojotone** | [Site](https://www.mojotone.com/pickups) | ★★★★ | Large US shop; massive reputation. |
-| **Roswell** | [Site](https://roswellpickups.com/) | ★★ / ★★★ | High-quality Asian OEM (formerly WSC). |
-| **Sigil Pickups** | [Site](https://sigilpickups.ca/) | ★★★★★ | Canadian high-end boutique. |
-| **Sin Pickups** | [Site](https://carterrosalie.wixsite.com/sinpickups/single-coils) | ★★★ | High-value North Carolina winds. |
-| **Stonewall** | [Site](https://www.stonewallpickups.com/) | ★★★★★ | Vast selection of hand-wound options. |
-| **Zexcoil** | [Site](https://lawingmusicalproducts.com/) | ★★★★★ | Silent, high-tech coil engineering. |
+### 🛠️ Independent & Smaller Boutique
+| Brand | Link | Origin | Rating | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **8 Bomb Custom** | [Site](https://www.8bombcustom.com/pickups) | 🇧🇾 BLR | ★★★★★★ | High-end PAF clones based in Belarus. |
+| **Aero Instruments** | [Site](https://www.aeroinstrument.com/index.html) | 🇺🇸 USA | — | Specialized in high-end Bass pickups. |
+| **Alegree Pickups** | [Site](https://www.alegree.co.uk/pages/alegree-handwound-pickups) | 🇬🇧 UK | ★★★ | British winder from Surrey; good selection. |
+| **Alexander Pribora**| [Site](https://www.priborapickups.com/) | 🇰🇿 KAZ | ★★/★★★★ | Moved to Kazakhstan; excellent economy/premium. |
+| **Amalfitano** | [Site](https://amalfitanopickups.com/pickups.php) | 🇺🇸 USA | ★★★★★ | Boutique winds for various celebrities. |
+| **Amber Pickups** | [Site](https://www.amberpickups.com/) | 🇩🇪 DEU | ★★★★★★ | Wolfgang Damm; inventor of the P94. |
+| **Angeltone** | [Site](https://www.angeltone.com/) | 🇺🇸 USA | ★★★★☆ | Made on vintage winding machines. |
+| **Arcane Inc.** | [Site](https://www.arcaneinc.com/) | 🇺🇸 USA | ★★★ | Boutique shop winding all sorts of styles. |
+| **Artec Sounds** | [Site](https://www.artecsound.com/) | 🇰🇷 KOR | ★★ | Massive OEM supplier for Tonerider/GFS. |
+| **Arty's Custom** | [Site](https://www.artys-custom-guitars.com/) | 🇦🇹 AUT | ★★★★★ | Austrian winder; periodic batch sales. |
+| **Azure Guitars** | [Site](https://www.azureguitars.com/) | 🇳🇴 NOR | ★★★★ | Icelandic winder living in Norway. |
+| **Benson Custom** | [Site](https://www.bensoncustom.com/) | 🇺🇸 USA | ★★ | Very affordable hand-wound pickups. |
+| **BG Pickups** | [Site](https://www.bgpickups.net/) | 🇺🇸 USA | ★★★★ | Brian Gunsher; fair prices from Colorado. |
+| **Blackstock** | [Site](https://blackstockpickups.com/shop) | 🇺🇸 USA | ★★★★ | Phillip McKnight’s (YouTube) pickup line. |
+| **Dominger** | [Site](https://dominger-pickups.com/) | 🇺🇸 USA | ★★★☆ | Boutique winds sold via Etsy. |
+| **Dragonfire** | [Site](https://dragonfirepickups.com/) | 🇺🇸 USA | ★★ | Budget-friendly active-style passives. |
+| **Doyle Coils** | [Site](https://www.doylecoils.com/) | 🇺🇸 USA | ★★★★★★ | High-end clones of PAFs and humbuckers. |
+| **Dylan Pickups** | [Site](https://dylantalkstone.com/) | 🇺🇸 USA | ★★★★★ | YouTuber Dylan Talks Tone’s brand. |
+| **Eternal Guitars** | [Site](https://www.eternal-guitars.com/pickups) | 🇬🇧 UK | ★★★★★ | UK-based luthier and winder. |
+| **Euphony Pickups** | [Site](https://euphonypickups.com/) | 🇵🇱 POL | ★★★★ | Polish makers; specialize in reliced parts. |
+| **FatPups** | [Site](https://fatpups.com/) | 🇺🇸 USA | ★★★ | Good and affordable Strat/Tele selection. |
+| **Fleor/Oripure** | [Site](https://iknmusic.com/) | 🇨🇳 CHN | ★/★★ | Chinese house brands; high performance/price. |
+| **Fokin Pickups** | [Site](https://fokinpickups.com/) | 🇷🇺 RUS | ★★ | High-performance Russian-made winds. |
+| **Gemini Pickups** | [Site](https://www.geminipickups.co.uk/) | 🇬🇧 UK | ★★★★ | Wales-based independent winder. |
+| **GFS Fetish** | [Site](https://www.guitarfetish.com/GFS-Guitar-Pickups_c_7.html) | 🇺🇸 USA | ★ | Famous budget king; Artec manufactured. |
+| **IronGear** | [Site](https://www.irongear.co.uk/) | 🇬🇧 UK | ★★★ | Known for precision boutique clones. |
+| **Kloppmann** | [Site](https://www.kloppmann-electrics.com/en/) | 🇩🇪 DEU | ★★★★★★ | Elite German vintage correctness. |
+| **Lundgren** | [Site](https://lundgren.se/en/) | 🇸🇪 SWE | ★★★★ | Swedish high-end legend (Metal/Meshuggah). |
+| **Mojo Pickups** | [Site](https://www.mojopickups.co.uk/) | 🇬🇧 UK | ★★★-★★★★★ | UK-based; specialized in NOS/Vintage styles. |
+| **Mojotone** | [Site](https://www.mojotone.com/pickups) | 🇺🇸 USA | ★★★★ | Large US shop; highly respected reputation. |
+| **Roswell** | [Site](https://roswellpickups.com/) | 🇰🇷 KOR | ★★/★★★ | Quality Asian OEM (WSC). |
+| **Sigil Pickups** | [Site](https://sigilpickups.ca/) | 🇨🇦 CAN | ★★★★★ | High-end Canadian boutique humbuckers. |
+| **Sin Pickups** | [Site](https://carterrosalie.wixsite.com/sinpickups/single-coils) | 🇺🇸 USA | ★★★ | Chris Carter; high-value custom winds. |
+| **Stonewall** | [Site](https://www.stonewallpickups.com/) | 🇺🇸 USA | ★★★★★ | Huge selection of hand-wound options. |
+| **Zexcoil** | [Site](https://lawingmusicalproducts.com/) | 🇺🇸 USA | ★★★★★ | Silent, high-tech engineering (Dr. Lawing). |
 
 ---
 
 ### 🕯️ Legacy / Retired / Inactive List
-*Historical winders; items found on the used market are rare/collectible.*
+| Brand | Origin | Status | Notes |
+| :--- | :--- | :--- | :--- |
+| [**Klein Pickups**](https://www.kleinpickups.com/) | 🇺🇸 USA | Inactive | Chris Klein passed away March 2025. |
+| [**The Pickup Wizard**](https://pickupwizard.com) | 🇨🇦 CAN | Retired | Legendary Canadian vintage specialist. |
+| **Peter Florance Voodoo** | 🇺🇸 USA | Inactive | Passed away; legendary PAF clones. |
+| **Electric City** | 🇺🇸 USA | Retired | Highly regarded vintage winds. |
+| **Mike Turk** | 🇺🇸 USA | Inactive | "Holy Grail" PAF expert. |
+| **Scatterbrane** | 🇺🇸 USA | Inactive | Ron Kinkade; shut down 2016. |
+| **Velvet Hammer** | 🇺🇸 USA | Inactive | Red Rhodes passed away in 1995. |
+| **Over The Pond Guy** | 🇬🇧 UK | Inactive | Highly collectible boutique PAFs. |
 
-* [**The Pickup Wizard**](https://pickupwizard.com) - *Retired legendary Canadian winder.*
-* [**Klein Pickups**](https://www.kleinpickups.com/) - *Chris Klein passed away March 2025.*
-* **Mike Turk Pickups** - *Highly regarded "Holy Grail" PAF expert.*
-* **Peter Florance Voodoo** - *Passed away.*
-* **Electric City Pickups** - *Retired.*
-* **Over The Pond Guy** - *Holy Grail PAF clones.*
-* **Scatterbrane Pickups** - *Ron Kinkade; shut down 2016.*
-* **Velvet Hammer** - *Red Rhodes passed away in 1995.*
-* **JC Pickups** - *John Collins passed away.*
-* **Rose Pickups** - *Shut down due to owner burnout.*
-
-
-
----
+[⬆ Back to Top](#top)
