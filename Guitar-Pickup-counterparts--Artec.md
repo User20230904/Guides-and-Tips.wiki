@@ -1,29 +1,54 @@
-# Artec Pickup Clone Cross-Reference List
+# ARTEC STANDARD SERIES (Model Prefix Guide)
 # -----------------------------------------------------------------
-# This list maps Artec/Giovanni models to their "name-brand" 
-# counterparts (Seymour Duncan, Gibson, DiMarzio, etc.)
+# The high-volume OEM powerhouse. Look for these codes on baseplate stickers.
 # -----------------------------------------------------------------
 
-| Artec Model         | Primary Clone Target   | Magnet    | DC Resistance    | Tone Profile                  |
-|:--------------------|:-----------------------|:----------|:-----------------|:------------------------------|
-| VH59 (Vintage Hot)  | SD '78 (EVH)           | Alnico 5  | 8.4k (B)/7.4k (N)| The "Brown Sound"; bright.    |
-| VH-Rock / VH2       | SD Custom Custom       | Alnico 5  | 11.6k (B)/8.6k (N)| High output, thick mids.      |
-| GVH-1 (Giovanni)    | SD SH-1 ('59)          | Alnico 5  | 8.8k (B)/8.0k (N)| Premium PAF; scooped mids.    |
-| GVH-2 (Giovanni)    | Gibson Burstbucker     | Alnico 3  | 8.8k (B)/8.2k (N)| Antique tone; woody, warm.    |
-| HBC / CLE           | Gibson '57 Classic     | Alnico 2  | 8.0k (B)/7.6k (N)| Standard PAF; chewy treble.   |
-| H76 (Power Rails)   | DiMarzio X2N           | Ceramic   | 15.8k            | Ultra-high gain; aggressive.  |
-| HSA (Hot Rails)     | SD Hot Rails           | Ceramic   | 12.5k            | SC-sized HB; heavy mids.      |
-| LBA (Blade)         | Joe Barden S-Deluxe    | Alnico 5  | 6.5k - 9.0k      | Hi-fi clarity; hum-canceling. |
-| V90 / H90           | Gibson P-90            | Alnico 5  | 8.0k - 9.5k      | Snappy, growling P90 tone.    |
-| LSC70 / LSA70       | Danelectro Lipstick    | Alnico 5  | 4.8k             | Chimey, thin, retro jangle.   |
-| TVFT / TVFR         | Gretsch Filter'Tron    | Alnico 5  | 5.9k             | Gretsch "twang"; defined.     |
+MODEL CODE | TARGET STYLE      | MAGNET  | DC RESISTANCE    | TONE PROFILE
+-----------|-------------------|---------|------------------|--------------------------
+LPA84      | Gibson '59 PAF    | Alnico 5| 8.4k (B)/8.0k (N) | Airy, clear, vintage.
+LPA2       | Alnico II Pro     | Alnico 2| 8.2k (B)/7.6k (N) | Smooth, warm, spongy.
+LPC12      | Classic Humbucker | Ceramic | 8.5k (B)/7.5k (N) | Bright, punchy, compressed.
+LPC210     | Hot Ceramic       | Ceramic | 16.0k (B)/9.0k (N)| Metal-focused, aggressive.
+HXT / HXB  | SD SH-4 (JB)      | Alnico 5| 16.4k (B)/10.0k (N)| Hot-rodded rock, mid-kick.
+LSC80      | Lipstick Tube     | Alnico 5| 8.0k (B)/4.9k (N) | Retro chime, thin & twangy.
+SSA12      | Vintage Strat     | Alnico 5| 6.6k (B)/6.3k (N) | Staggered poles, 60s glass.
+SSC12      | Ceramic Strat     | Ceramic | 5.5k (Set)        | Budget pop/rock, flat mids.
+TRA44      | Vintage Tele      | Alnico 5| 7.4k (B)          | Classic bridge snap/twang.
+TNC        | Tele Neck         | Alnico 5| 6.8k (N)          | Rounded, warm, chrome cover.
+SBA73      | Hot Rails (Strat) | Alnico 5| 12.0k (Set)       | Thick humbucker-in-single.
+ASA90      | P90 Soapbar       | Alnico 5| 8.8k (Set)        | Raw, gritty, mid-forward.
+MHC        | Mini-Humbucker    | Ceramic | 6.5k (Set)        | Firebird style, high bite.
+LDE        | Active (EMG style)| Ceramic | Active Circuit    | Silent, high-output, metal.
 
 # -----------------------------------------------------------------
-# TECHNICAL SPECS & WIRING (Standard Artec 4-Wire)
+# GIOVANNI CUSTOM SHOP (High-Tier Division)
 # -----------------------------------------------------------------
-# RED          : Hot (Signal)
-# WHITE + BLACK: Series Link (Solder together and tape off)
-# GREEN + BARE : Ground (Solder to pot casing)
+# Uses German Silver baseplates, scatter-winding, and premium wire.
 # -----------------------------------------------------------------
-# NOTE: Artec is the OEM for brands like GFS (Guitar Fetish), 
-# Wilkinson, and Dragonfire. Specs may vary slightly by brand.
+
+MODEL NAME | TARGET STYLE      | MAGNET  | DC RESISTANCE    | TONE PROFILE
+-----------|-------------------|---------|------------------|--------------------------
+GVH-1      | 1950s Gibson PAF  | Alnico 5| 8.8k (B)/8.0k (N) | Boutique PAF, wide dynamics.
+GVH-2      | Modern Vintage    | Alnico 2| 8.8k (B)/8.0k (N) | Creamy leads, soft treble.
+G59        | Raw 1959 PAF      | Alnico 5| 8.4k (B)/8.0k (N) | Sand-cast magnets, raw grit.
+MCH-2      | Boutique Hot HB   | Alnico 5| 14.0k (B)/10.0k (N)| High-def distortion, tight.
+GVS-50     | '54 Strat         | Alnico 5| 6.3k (B)/5.8k (N) | Heavy Formvar wire, bell chime.
+GVS-60     | '62 Strat         | Alnico 5| 6.5k (B)/6.3k (N) | Plain Enamel wire, bluesy mids.
+GCS-1      | Texas Special     | Alnico 5| 10.2k (B)/6.5k (N)| Overwound, thick, SRV style.
+GVT-1      | '52 Tele Set      | Alnico 5| 9.0k (B)/7.5k (N) | Fiber bobbins, vintage snarl.
+VSOAP      | Vintage P90       | Alnico 5| 9.5k (B)/8.0k (N) | Bees-wax potted, thick growl.
+G-Stacked  | Noiseless Strat   | Alnico 5| 7.4k (B)/6.9k (N) | No hum, keeps single-coil bite.
+HUM-P90    | P94 Style         | Alnico 5| 8.5k (Set)        | True P90 in humbucker size.
+
+# -----------------------------------------------------------------
+# TECHNICAL IDENTIFICATION & WIRING
+# -----------------------------------------------------------------
+# Standard 4-Wire (Artec/Korean Code):
+#   - SIGNAL (HOT): Red
+#   - COIL LINK: White + Black
+#   - GROUND: Green + Bare
+#
+# Giovanni Series Specifics:
+#   - Often uses vintage-correct Braided Shield (Single Conductor).
+#   - Features Nickel Silver (18% Nickel) baseplates for clarity.
+# -----------------------------------------------------------------
