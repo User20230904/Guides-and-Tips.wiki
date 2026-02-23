@@ -1,57 +1,56 @@
-# Master Guitar Pickup Hierarchy & Technical Database (2026)
+# 🎸 Master Guitar Pickup Hierarchy & Technical Database (2026)
 
-This database categorizes pickup brands by engineering specifications, material quality, and manufacturing origin. Use this for technical documentation or project planning.
+<a name="top"></a>
+This database categorizes pickup brands by engineering specifications, material quality, and manufacturing origin.
 
-| Tier | Brand | Manufacturing Origin | Technical Highlight | Best For |
+---
+
+### 🏆 The Tier List
+
+| Tier | Brand | Manufacturing | Technical Highlight | Best For |
 | :--- | :--- | :--- | :--- | :--- |
-| **S** | **Oil City** | UK (Hand-wound) | Scatter-wound; ultra-low internal capacitance. | Pro Recording / Boutique |
-| **S** | **Gotoh** | Japan | Tight magnetic flux tolerances; low noise floor. | Precision / High-End Japanese |
-| **S** | **Tonerider** | UK/China | Own-factory QC; simulated hand-winding patterns. | Professional Value |
-| **A** | **Giovanni** | Korea (Artec) | Nickel Silver baseplates; sand-cast magnets. | Boutique Tone on a Budget |
-| **A** | **IronGear** | UK (Custom Spec) | Specific turn-counts tuned for precise cloning. | Targeted "Clone" Targets |
-| **A** | **Roswell** | Korea | Spectrum analysis used for vintage-accurate EQ. | Vintage Restoration |
-| **A** | **Oripure** | China (Premium) | Upgraded shielding; higher grade copper wire. | High-Fidelity Upgrades |
-| **B** | **Musiclily Pro**| Korea/China | Vacuum wax potting; reliable Alnico grades. | Reliable Gigging / All-Rounder |
-| **B** | **Dragonfire** | USA (Design) | High inductance (Henries); mid-focused "Power." | Metal / Thrash / Hard Rock |
-| **B** | **Wilkinson** | Korea/China | Traditionalist, balanced "safe" designs. | Versatile Utility |
-| **B** | **GFS / Ganson**| USA/China | Retro aesthetics; Kwik-Plug solderless systems. | Retro Visuals / Easy Install |
-| **B** | **Vanson** | UK (Design) | Unique magnet R&D (Neodymium/Alnico hybrids). | Experimental Tones |
-| **B** | **Warman** | UK (Design) | High-output aggressive rock specialists. | Punk / Hard Rock |
-| **C** | **Fleor / Donlis**| China | Standard Alnico; highest volume accessibility. | Project Guitars / DIY |
-| **C** | **Guyker** | China | Custom aesthetic focus; etched & engraved covers. | Visual Custom Builds |
-| **C** | **Dopro** | China | General utility Alnico; focus on hardware sets. | Basic Repairs |
-| **D** | **Artec Std.** | Korea/China | Global OEM standard; Ceramic/functional. | Basic Functionality |
-| **D** | **Belcat** | China | Entry-level OEM; reliable but generic. | Budget Repairs |
-| **D** | **Saphue/Kmise**| China | Absolute entry-level; high-volume utility. | Learning / Practice |
+| **S** | **Oil City** | UK (Hand-wound) | **Scatter-wound**; ultra-low capacitance. | Boutique "Soul" |
+| **S** | **Gotoh** | Japan | High mechanical precision; **low noise floor**. | Japanese Hi-Fi |
+| **S** | **Tonerider** | UK/China | Own-factory QC; **simulated hand-winding**. | Pro-Level Value |
+| **A** | **Tesla** | South Korea | **Original R&D**; high-fidelity designs. | Modern Clarity |
+| **A** | **Giovanni** | Korea (Artec) | **Nickel Silver** plates; sand-cast Alnico. | Premium Vintage |
+| **A** | **IronGear** | UK (Custom) | Precision-tuned recipes for **Target Clones**. | Replica Tones |
+| **A** | **Roswell** | Korea (WSC) | Spectrum-analyzed vintage coil accuracy. | Restorations |
+| **A** | **Oripure** | China (Premium) | Upgraded shielding; higher grade copper. | High-Spec DIY |
+| **B** | **Musiclily Pro**| Korea/China | **Vacuum wax potting**; reliable Alnico. | Reliable Gigging |
+| **B** | **Dragonfire** | USA (Design) | High **Inductance (Henries)**; punchy mids. | Metal & Thrash |
+| **B** | **Wilkinson** | Korea/China | Balanced traditionalist "safe" designs. | General Utility |
+| **B** | **GFS / Ganson** | USA/UK/China | **Kwik-Plug** (GFS); Vintage Replicas (Ganson). | Retro / Easy Mod |
+| **B** | **Vanson** | UK (Design) | Unique **Magnet R&D** (Neo/Alnico hybrids). | Experimental |
+| **B** | **Warman** | UK (Design) | High-output, aggressive rock specialists. | Punk / Heavy Rock |
+| **C** | **Fleor / Donlis**| China | Standard Alnico; high-volume accessibility. | Project Guitars |
+| **C** | **Guyker** | China | **Aesthetic focus** (Etched/Engraved covers). | Visual Customs |
+| **D** | **Artec Std.** | Korea/China | Global OEM standard; Ceramic/functional. | Basic Repairs |
+| **D** | **Belcat** | China | Entry-level OEM; reliable but generic. | Budget Fixes |
 
 ---
 
-## Technical Specifications Summary
+## 🛠️ Technical Specifications
 
-### The Baseplate Material Test
-The metal plate on the bottom of your pickup determines your high-end clarity. 
+### 1. Baseplate Metallurgy
+The metal plate on the bottom of the pickup acts as a filter for your tone.
 
-
-
-* **Nickel Silver (Silver/Grey):** Found in **Tier S & A**. It is magnetically transparent, meaning it doesn't "choke" the signal. It preserves all the high-end sparkle and note definition.
-* **Brass (Gold/Yellow):** Found in **Tier B & C**. Brass is highly conductive, which creates "eddy currents" that roll off high frequencies. This results in a warmer, darker, and slightly "muddier" sound.
-* **Plastic/Zinc:** Found in **Tier D (OEM)**. Functional for beginners but lacks the harmonic depth of metal-based pickups.
-
-### Understanding Magnets
-* **Alnico 2:** Smooth, warm, low output (Classic Blues/Jazz).
-* **Alnico 3:** Low output, very clear, high note separation.
-* **Alnico 4:** Very flat EQ; the "honest" magnet.
-* **Alnico 5:** Bold, punchy, high-end "bite" (The standard for Rock).
-* **Alnico 8:** Massive output, high mids, tight lows (Metal).
-* **Ceramic:** Fast, aggressive, compressed (High Gain Metal).
+* **Nickel Silver (Non-Magnetic):** Found in **Tier S & A**. It allows the full frequency range to pass through to the jack. Preserves high-end "sparkle."
+* **Brass (Conductive):** Found in **Tier B & C**. Creates "eddy currents" that roll off treble and boost low-mids. Sounds "warmer" but less detailed.
 
 
 
-### Standard Wiring Color Codes
-*Applies to Musiclily, Artec, Giovanni, Fleor, IronGear, and Dragonfire.*
+### 2. Magnet Selection Guide
+* **Alnico 2:** Warm, vintage, soft attack.
+* **Alnico 5:** Punchy, bold, aggressive "bite."
+* **Ceramic:** Fast attack, high output. **Note:** For *good mids*, look for low-resistance ceramic builds (~6k-10k ohms) like the **Tesla Plasma-RS1**.
 
-* **Red:** Hot (Signal Output)
-* **White & Black:** Series Link (Solder these two together and tape them off)
-* **Green & Bare:** Ground (Solder both to the back of the volume pot)
 
----
+
+### 3. Wiring Color Codes (Standard 4-Conductor)
+*Standard for Tesla, Artec, Giovanni, Musiclily, and IronGear.*
+
+```text
+RED           -> Hot (Signal)
+WHITE + BLACK -> Series Link (Solder together & tape off)
+GREEN + BARE  -> Ground (Solder to back of pot)
