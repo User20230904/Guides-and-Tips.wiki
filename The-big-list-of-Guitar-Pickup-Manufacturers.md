@@ -75,6 +75,7 @@
 | **Lundgren** | [Site](https://lundgren.se/en/) | 🇸🇪 SWE | ★★★★ | Swedish high-end legend (Metal/Meshuggah). |
 | **Mojo Pickups** | [Site](https://www.mojopickups.co.uk/) | 🇬🇧 UK | ★★★-★★★★★ | UK-based; specialized in NOS/Vintage styles. |
 | **Mojotone** | [Site](https://www.mojotone.com/pickups) | 🇺🇸 USA | ★★★★ | Large US shop; highly respected reputation. |
+| **Phrilam** | [Site](https://www.ebay.com/itm/358081954257) | 🇨🇳 CHN | ★★ | Factory specializing in hand-wound traditional ST/LP styles. |
 | **Roswell** | [Site](https://roswellpickups.com/) | 🇰🇷 KOR | ★★/★★★ | Quality Asian OEM (WSC). |
 | **Sigil Pickups** | [Site](https://sigilpickups.ca/) | 🇨🇦 CAN | ★★★★★ | High-end Canadian boutique humbuckers. |
 | **Sin Pickups** | [Site](https://carterrosalie.wixsite.com/sinpickups/single-coils) | 🇺🇸 USA | ★★★ | Chris Carter; high-value custom winds. |
