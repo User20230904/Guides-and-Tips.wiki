@@ -1,71 +1,128 @@
-# ⚡ Tesla Pickups: Comprehensive Model & Spec Database
+# ⚡ Tesla Pickups: The Official Master Database (2026)
 
-Tesla is a South Korea-based manufacturer known for using spectrum analysis to replicate vintage tones. This database provides a high-fidelity map of their 2026 catalog, including technical specs and industry-standard counterparts.
-
----
-
-## 💎 OPUS Series (Custom Shop Performance)
-*Marketed as "Better than Hand-Wound," using precision automation for consistency.*
-
-| Model | Magnet | Resistance (DCR) | Resonant Peak | Tone Profile | Counterpart / Clone |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Opus-1** | Alnico 5 | N: 8.0k / B: 8.0k | 7.5 kHz | Warm Bass / Clear Highs | **SD SH-1 '59** |
-| **Opus-2** | Alnico 5 | N: 10.0k / B: 11.5k | 5.9 kHz | Thick P90-in-HB Sound | **Gibson P-94** |
-| **Opus-4** | Alnico 5 | N: 7.3k / B: 9.2k | 5.8 kHz | Balanced Mid-High | **Gibson Burstbucker** |
-| **Opus-G1** | Alnico 5 | N: 7.3k / B: 8.0k | 7.1 kHz | Unpotted "Vintage" Vibe | **SD Seth Lover** |
+<a name="top"></a>
+This database provides a comprehensive map of the official Tesla South Korea lineup, including proprietary series and their industry-standard counterparts.
 
 ---
 
+## 📑 Table of Contents
+* [CROW Series (Signature/Boutique)](#crow)
+* [OPUS Series (Premium/Hand-Wound)](#opus)
+* [VR & Time Machine Series (Vintage)](#vr)
+* [PLASMA Series (Modern/High-Gain)](#plasma)
+* [Active Series (AH/AS)](#active)
+* [XT Series (Kelt/Vega/Kepler)](#xt)
+* [Bass & Specialty Series](#bass)
+* [Wiring Technical Reference](#wiring)
+
+---
+
+<a name="crow"></a>
+## 🦅 CROW Series (Signature & High-Output)
+*The newest premium line featuring the Steve Signature models and specialized "i" series.*
+
+| Model | Type | Magnet | Counterpart / Clone of |
+| :--- | :--- | :--- | :--- |
+| **CROW-STEVE SIG 1 & 2** | Humbucker | Alnico 5 | **DiMarzio Steve Vai (Evo/Gravity Storm)** |
+| **CROW-i6 / CROW-i7** | Humbucker | Alnico 5 | **Bare Knuckle Juggernaut** (Prog/Djent) |
+| **CROW-80 / 85 / 90** | Humbucker | Alnico 5 | **EMG 81/85/60** (Passive versions) |
+| **CROW-807 / 907** | 7-String HB | Alnico 5 | **SD Nazgul/Sentient 7** |
+| **CROW-S1** | Single Coil | Alnico 5 | **Boutique High-Output Single** |
+
+---
+
+<a name="opus"></a>
+## 💎 OPUS Series (Premium / artisan)
+*Tesla's flagship "Artisan" series utilizing ultra-precision winding.*
+
+| Model | Type | Magnet | Counterpart / Clone of |
+| :--- | :--- | :--- | :--- |
+| **OPUS-1** | Humbucker | Alnico 5 | **Seymour Duncan SH-1 '59** |
+| **OPUS-2** | Single Coil | Alnico 5 | **Fender Custom Shop Fat '50s** |
+| **OPUS-59 Classic** | Humbucker | Alnico 5 | **Gibson Custombucker / PAF** |
+| **OPUS-G1 / G2 / G3** | Humbucker | Alnico 5 | **SD Seth Lover / Boutique PAF** |
+| **OPUS-TE / TE-STS** | Telecaster | Alnico 5 | **Fender '51 Nocaster** |
+| **OPUS-M1 / M2 / M3** | Humbucker | Alnico 5 | **Boutique "Modern" PAF** |
+
+---
+
+<a name="vr"></a>
 ## 🕰️ VR & Time Machine Series (Vintage Reflection)
-*Historically accurate replicas based on spectrum-analyzed samples from the 50s and 60s.*
+*Spectrum-analyzed replicas of era-specific historical pickups.*
 
-| Model | Magnet | Resistance (DCR) | Resonant Peak | Key Feature | Counterpart / Clone |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Time Machine '57** | Alnico 5 | 6.5k (Bridge) | 8.2 kHz | Staggered Poles | **Fender '57 Strat** |
-| **Time Machine '60** | Alnico 5 | 6.8k (Bridge) | 7.9 kHz | Heavy Formvar Wire | **Fender '62 Strat** |
-| **VR-1** | Alnico 5 | 6.8k (Bridge) | 7.9 kHz | Vintage Cloth Wire | **Std 50s Strat** |
-| **VR-3** | Alnico 2 | N: 7.6k / B: 8.4k | 7.2 kHz | Creamy "Slash" Tone | **SD Alnico II Pro** |
-| **VR-60 Classic** | Alnico 5 | N: 7.3k / B: 8.0k | 7.2 kHz | Smooth Mids | **Gibson '57 Classic** |
-| **VR-Nitro** | Alnico 5 | 13.5k (Bridge) | 5.5 kHz | High Output PAF | **SD SH-5 Custom** |
-
----
-
-## 🩸 PLASMA Series (Modern / High-Gain)
-*Engineered for metal and aggressive styles with high inductance and ceramic power.*
-
-| Model | Magnet | Resistance (DCR) | Resonant Peak | Format | Counterpart / Clone |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Plasma-RS1** | Ceramic | 9.7k | 5.3 kHz | Single-Slot Rail | **SD Hot Rails** |
-| **Plasma-X1** | Alnico 5 | 14.6k (Bridge) | 5.5 kHz | Full Humbucker | **SD SH-6 Distortion** |
-| **Plasma-FH1** | Ceramic | 7.3k | 5.6 kHz | Fat Pole Piece | **DiMarzio Super Dist.** |
-| **Plasma-3** | Alnico 5 | 16.7k (Bridge) | 5.1 kHz | High Sustain | **SD SH-4 JB** |
+| Model | Type | Magnet | Counterpart / Clone of |
+| :--- | :--- | :--- | :--- |
+| **TIME MACHINE 57/60/63**| Single Coil | Alnico 5 | **Vintage Era Fender Strats** |
+| **VR-60 Classic** | Humbucker | Alnico 5 | **Gibson '57 Classic** |
+| **VR-2 / VR-3** | Humbucker | Alnico 5/2 | **SD JB/Jazz & APH-1 Slash** |
+| **VR-NITRO** | Humbucker | Alnico 5 | **SD SH-5 Duncan Custom** |
+| **VR-EXTREME** | Humbucker | Alnico 5 | **SD SH-6 Distortion (Passive)** |
+| **VR-P90 / DOG EAR** | P90 | Alnico 5 | **Gibson P-90 Vintage** |
 
 ---
 
-## 🔋 AH-Series (Active Special)
-*Preamp-driven pickups with ultra-low current consumption (90μA).*
+<a name="plasma"></a>
+## 🩸 PLASMA Series (Modern / Metal)
+*Aggressive output with high-inductance coils.*
 
-| Model | Magnet | Resonant Peak | Battery Life | Notes | Counterpart / Clone |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **AH-1** | Alnico 5 | 3.5 kHz | 6,000 Hrs | Open/Organic Active | **EMG 85** |
-| **AH-2** | Ceramic | 2.6 kHz | 6,000 Hrs | Aggressive Chug | **EMG 81** |
-| **AH-5** | Alnico 5 | 8.6 kHz | 6,000 Hrs | Blistering Treble | **EMG 81-X** |
-
----
-
-## 🎸 CORONA & Bass Series
-| Model | Type | Resistance (DCR) | Resonant Peak | Counterpart / Clone |
-| :--- | :--- | :--- | :--- | :--- |
-| **Corona-B1** | J-Bass | N: 7.1k / B: 7.6k | 6.8 kHz | **Fender 60s Jazz** |
-| **Corona-B2** | 5-Str J | N: 7.5k / B: 8.0k | 8.0 kHz | **Aguilar AG 5J-HC** |
-| **Corona-76SM** | Soapbar | 15.8k | 4.4 kHz | **Bartolini Soapbar** |
-| **VR-B3** | P-Bass | 11.2k | 9.0 kHz | **Fender P-Vintage** |
+| Model | Type | Magnet | Counterpart / Clone of |
+| :--- | :--- | :--- | :--- |
+| **PLASMA-X1 / X2 / X3** | Humbucker | Alnico/Ceram | **SD Invader / DiMarzio Super Dist.** |
+| **PLASMA-3** | Humbucker | Alnico 5 | **Seymour Duncan SH-4 JB** |
+| **PLASMA-FH1** | Fat Pole | Ceramic | **DiMarzio Super Distortion** |
+| **PLASMA-RS1 / RS2** | Rail HB | Ceramic | **SD Hot Rails / Cool Rails** |
+| **PLASMA-P90H** | P90-size HB | Ceramic | **High-Output Soapbar Humbucker** |
 
 ---
 
-## 🛠️ Technical Reference: Tesla 4-Conductor Wiring
-Tesla uses a proprietary color code. Do **NOT** use Seymour Duncan or DiMarzio maps.
+<a name="active"></a>
+## 🔋 AH & AS Series (Active)
+*Low-current consumption (90μA) active circuitry.*
 
-* **RED:** Hot (Signal)
-* **WHITE & BLACK:** Series Link (Solder together for standard HB; use for Coil-Split)
-* **GREEN & BARE:** Ground
+| Model | Type | Magnet | Counterpart / Clone of |
+| :--- | :--- | :--- | :--- |
+| **AH-1 / AH-2** | Active HB | Alnico/Ceram | **EMG 85 / EMG 81** |
+| **AH-3 / AH-4** | Active HB | Alnico 5 | **EMG 60 / EMG 57** |
+| **AH-5 (SPECIAL)** | Active HB | Ceramic | **EMG 81-X** |
+| **AS-1 / AS-2** | Active Single | Alnico 5 | **EMG SA / EMG S** |
+| **AH-EXTREME** | Active HB | Ceramic | **Seymour Duncan Blackouts** |
+
+---
+
+<a name="xt"></a>
+## 🛠️ TESLA-XT SERIES (Value Performance)
+*Secondary brands Kelt, Vega, and Kepler targeting high-value upgrades.*
+
+| Model | Series | Format | Note |
+| :--- | :--- | :--- | :--- |
+| **KELT-2 / 3** | KELT | Humbucker | Traditional Alnico tone profiles. |
+| **KELT-S1 / S2** | KELT | Single | Budget vintage Strat upgrades. |
+| **VEGA-M1 / M2 / M3** | VEGA | Humbucker | Modern voiced ceramic high-gain. |
+| **KEPLER-B1 / B2 / B3** | KEPLER | Bass | Precision and Jazz budget sets. |
+| **KEPLER-SB1 / SB2** | KEPLER | Bass Soapbar | Modern soapbar for 5/6 string. |
+
+---
+
+<a name="bass"></a>
+## 🎸 BASS Series (Corona & VR-Bass)
+| Model | Type | Counterpart / Clone of |
+| :--- | :--- | :--- |
+| **VR-B1 / B2 / B3** | J/P Bass | **Fender 60s/70s Jazz & Precision** |
+| **VR-MM4 / MM5** | Musicman | **MusicMan Stingray** |
+| **CORONA-B1 / B2 / B3** | Bass HB | **Bartolini Modern Soapbar** |
+| **CORONA-4SC / 5SC** | Single Coil | **Aguilar DCB** |
+| **CORONA-76SM** | Soapbar | **EMG 40/45 Series** |
+
+---
+
+<a name="wiring"></a>
+## 🛠️ Technical Reference: Wiring
+Tesla utilizes a proprietary color code. **Do not use Seymour Duncan maps.**
+
+* **RED:** Hot (Signal Output)
+* **WHITE:** North Finish (Link 1)
+* **BLACK:** South Finish (Link 2)
+* **GREEN:** Ground (Cold)
+* **BARE:** Shield (Ground)
+
+[⬆ Back to Top](#top)
