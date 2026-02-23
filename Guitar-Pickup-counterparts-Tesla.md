@@ -1,50 +1,71 @@
-# Tesla Pickup Master Clone & Specs List (2026 Edition)
-# -----------------------------------------------------------------
-# Tesla (Korea) uses premium components like Plain Enamel wire 
-# and 4-conductor leads for humbuckers.
-# -----------------------------------------------------------------
+# ⚡ Tesla Pickups: Comprehensive Model & Spec Database
 
-| Tesla Model          | Primary Clone Target   | Magnet    | DC Resistance    | Tone Profile / Vibe           |
-|:---------------------|:-----------------------|:----------|:-----------------|:------------------------------|
-| **HUMBUCKERS** |                        |           |                  |                               |
-| VR-60 Classic        | Gibson '57 Classic     | Alnico 5  | 8.0k (B)/7.2k (N) | Vintage PAF; balanced & clear.|
-| VR-1                 | SD SH-1 ('59)          | Alnico 5  | 8.6k (B)/7.4k (N) | Classic scooped rock tone.    |
-| VR-2                 | SD SH-2 (Jazz)         | Alnico 5  | 8.5k (B)/7.3k (N) | Ultra-clean, great for neck.  |
-| VR-3                 | SD SH-4 (JB)           | Alnico 5  | 14.2k (B)/7.8k (N)| Hot-rodded; mid-range punch.  |
-| VR-Nitro             | DiMarzio Tone Zone     | Alnico 5  | 8.5k (B)/7.3k (N) | Blistering output; fat mids.  |
-| VR-Extreme           | DiMarzio Super Dist.   | Ceramic   | 15.0k (B)        | Aggressive; 70s-80s crunch.   |
-| Opus-1               | SD Antiquity/Seth Lover| Alnico 5  | 8.0k (B)/7.2k (N) | Boutique PAF; "airy" feel.    |
-| Opus-G1              | Gibson Burstbucker     | Alnico 5  | 8.4k (B)/7.6k (N) | Unpotted vibe; vintage bite.  |
-| Shark (B/N)          | SD Alnico II Pro/Slash | Alnico 2  | 8.5k (B)/7.9k (N) | "Appetite" tone; creamy leads.|
-| Plasma-3             | SD SH-6 Distortion     | Ceramic   | 16.0k (B)        | High gain; tight for metal.   |
-| Plasma-X1            | SD Invader             | Ceramic   | 18.2k (B)        | Brutal lows; triple ceramic.  |
-| **ACTIVE MODELS** |                        |           |                  |                               |
-| AH-1                 | EMG 85 (Alnico style)  | Alnico 5  | Active Preamp    | Powerful but quiet; vacuum-sim.|
-| AH-2                 | EMG 81 (Ceramic style) | Ceramic   | Active Preamp    | Highest output; razor sharp.  |
-| AH-3                 | EMG 60 (Clean/Bright)  | Alnico 5  | Active Preamp    | Modern, high-headroom active. |
-| **SINGLE COILS** |                        |           |                  |                               |
-| VR-1 (Strat)         | Fender '54 Custom      | Alnico 5  | 6.8k (B)         | Vintage Strat quack; glass.   |
-| TV-S1                | Fender 50s-60s Vintage | Alnico 5  | 6.6k (B)/6.2k (N) | Staggered poles; grey bobbins.|
-| VR-TE (Tele)         | Fender Nocaster        | Alnico 5  | 8.5k (Set)       | Extraordinary balance; twang. |
-| Plasma-1             | SD Quarter Pound       | Alnico 5  | 6.5k (B)         | Blistering power for Strat.   |
-| Plasma-RS1 (Rail)    | SD Cool Rails          | Ceramic   | 9.7k (B)         | Rail humbucker in SC slot.    |
+Tesla is a South Korea-based manufacturer known for using spectrum analysis to replicate vintage tones. This database provides a high-fidelity map of their 2026 catalog, including technical specs and industry-standard counterparts.
 
-# -----------------------------------------------------------------
-# TECHNICAL DATA & WIRING
-# -----------------------------------------------------------------
+---
 
-# TESLA 4-WIRE HUMBUCKER COLOR CODES:
-# - RED            : Hot (Signal)
-# - WHITE + BLACK  : Series Link (Solder together and tape off)
-# - GREEN + SHIELD : Ground (Solder to pot casing)
+## 💎 OPUS Series (Custom Shop Performance)
+*Marketed as "Better than Hand-Wound," using precision automation for consistency.*
 
-# TESLA ACTIVE (AH) WIRING:
-# - RED            : DC 9V Battery (+)
-# - WHITE + BLACK  : Hot (Signal)
-# - GREEN + SHIELD : Ground
+| Model | Magnet | Resistance (DCR) | Resonant Peak | Tone Profile | Counterpart / Clone |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Opus-1** | Alnico 5 | N: 8.0k / B: 8.0k | 7.5 kHz | Warm Bass / Clear Highs | **SD SH-1 '59** |
+| **Opus-2** | Alnico 5 | N: 10.0k / B: 11.5k | 5.9 kHz | Thick P90-in-HB Sound | **Gibson P-94** |
+| **Opus-4** | Alnico 5 | N: 7.3k / B: 9.2k | 5.8 kHz | Balanced Mid-High | **Gibson Burstbucker** |
+| **Opus-G1** | Alnico 5 | N: 7.3k / B: 8.0k | 7.1 kHz | Unpotted "Vintage" Vibe | **SD Seth Lover** |
 
-# NOTE ON "THE SHARK": 
-# This model (often sold by IronGear or Tesla direct) is a specific 
-# clone of the Slash Alnico II set. It is famous for being the 
-# "budget king" of the Guns N' Roses tone.
-# -----------------------------------------------------------------
+---
+
+## 🕰️ VR & Time Machine Series (Vintage Reflection)
+*Historically accurate replicas based on spectrum-analyzed samples from the 50s and 60s.*
+
+| Model | Magnet | Resistance (DCR) | Resonant Peak | Key Feature | Counterpart / Clone |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Time Machine '57** | Alnico 5 | 6.5k (Bridge) | 8.2 kHz | Staggered Poles | **Fender '57 Strat** |
+| **Time Machine '60** | Alnico 5 | 6.8k (Bridge) | 7.9 kHz | Heavy Formvar Wire | **Fender '62 Strat** |
+| **VR-1** | Alnico 5 | 6.8k (Bridge) | 7.9 kHz | Vintage Cloth Wire | **Std 50s Strat** |
+| **VR-3** | Alnico 2 | N: 7.6k / B: 8.4k | 7.2 kHz | Creamy "Slash" Tone | **SD Alnico II Pro** |
+| **VR-60 Classic** | Alnico 5 | N: 7.3k / B: 8.0k | 7.2 kHz | Smooth Mids | **Gibson '57 Classic** |
+| **VR-Nitro** | Alnico 5 | 13.5k (Bridge) | 5.5 kHz | High Output PAF | **SD SH-5 Custom** |
+
+---
+
+## 🩸 PLASMA Series (Modern / High-Gain)
+*Engineered for metal and aggressive styles with high inductance and ceramic power.*
+
+| Model | Magnet | Resistance (DCR) | Resonant Peak | Format | Counterpart / Clone |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Plasma-RS1** | Ceramic | 9.7k | 5.3 kHz | Single-Slot Rail | **SD Hot Rails** |
+| **Plasma-X1** | Alnico 5 | 14.6k (Bridge) | 5.5 kHz | Full Humbucker | **SD SH-6 Distortion** |
+| **Plasma-FH1** | Ceramic | 7.3k | 5.6 kHz | Fat Pole Piece | **DiMarzio Super Dist.** |
+| **Plasma-3** | Alnico 5 | 16.7k (Bridge) | 5.1 kHz | High Sustain | **SD SH-4 JB** |
+
+---
+
+## 🔋 AH-Series (Active Special)
+*Preamp-driven pickups with ultra-low current consumption (90μA).*
+
+| Model | Magnet | Resonant Peak | Battery Life | Notes | Counterpart / Clone |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **AH-1** | Alnico 5 | 3.5 kHz | 6,000 Hrs | Open/Organic Active | **EMG 85** |
+| **AH-2** | Ceramic | 2.6 kHz | 6,000 Hrs | Aggressive Chug | **EMG 81** |
+| **AH-5** | Alnico 5 | 8.6 kHz | 6,000 Hrs | Blistering Treble | **EMG 81-X** |
+
+---
+
+## 🎸 CORONA & Bass Series
+| Model | Type | Resistance (DCR) | Resonant Peak | Counterpart / Clone |
+| :--- | :--- | :--- | :--- | :--- |
+| **Corona-B1** | J-Bass | N: 7.1k / B: 7.6k | 6.8 kHz | **Fender 60s Jazz** |
+| **Corona-B2** | 5-Str J | N: 7.5k / B: 8.0k | 8.0 kHz | **Aguilar AG 5J-HC** |
+| **Corona-76SM** | Soapbar | 15.8k | 4.4 kHz | **Bartolini Soapbar** |
+| **VR-B3** | P-Bass | 11.2k | 9.0 kHz | **Fender P-Vintage** |
+
+---
+
+## 🛠️ Technical Reference: Tesla 4-Conductor Wiring
+Tesla uses a proprietary color code. Do **NOT** use Seymour Duncan or DiMarzio maps.
+
+* **RED:** Hot (Signal)
+* **WHITE & BLACK:** Series Link (Solder together for standard HB; use for Coil-Split)
+* **GREEN & BARE:** Ground
