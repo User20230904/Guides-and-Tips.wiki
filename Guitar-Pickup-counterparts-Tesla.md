@@ -1,128 +1,79 @@
-# ⚡ Tesla Pickups: The Official Master Database (2026)
+# 🎸 Tesla Pickups: The Total Technical & Tone Repository
 
-<a name="top"></a>
-This database provides a comprehensive map of the official Tesla South Korea lineup, including proprietary series and their industry-standard counterparts.
-
----
-
-## 📑 Table of Contents
-* [CROW Series (Signature/Boutique)](#crow)
-* [OPUS Series (Premium/Hand-Wound)](#opus)
-* [VR & Time Machine Series (Vintage)](#vr)
-* [PLASMA Series (Modern/High-Gain)](#plasma)
-* [Active Series (AH/AS)](#active)
-* [XT Series (Kelt/Vega/Kepler)](#xt)
-* [Bass & Specialty Series](#bass)
-* [Wiring Technical Reference](#wiring)
+Verified technical data including the proprietary Tone Charts (EQ percentages).
 
 ---
 
-<a name="crow"></a>
-## 🦅 CROW Series (Signature & High-Output)
-*The newest premium line featuring the Steve Signature models and specialized "i" series.*
-
-| Model | Type | Magnet | Counterpart / Clone of |
-| :--- | :--- | :--- | :--- |
-| **CROW-STEVE SIG 1 & 2** | Humbucker | Alnico 5 | **DiMarzio Steve Vai (Evo/Gravity Storm)** |
-| **CROW-i6 / CROW-i7** | Humbucker | Alnico 5 | **Bare Knuckle Juggernaut** (Prog/Djent) |
-| **CROW-80 / 85 / 90** | Humbucker | Alnico 5 | **EMG 81/85/60** (Passive versions) |
-| **CROW-807 / 907** | 7-String HB | Alnico 5 | **SD Nazgul/Sentient 7** |
-| **CROW-S1** | Single Coil | Alnico 5 | **Boutique High-Output Single** |
-
----
-
-<a name="opus"></a>
-## 💎 OPUS Series (Premium / artisan)
-*Tesla's flagship "Artisan" series utilizing ultra-precision winding.*
-
-| Model | Type | Magnet | Counterpart / Clone of |
-| :--- | :--- | :--- | :--- |
-| **OPUS-1** | Humbucker | Alnico 5 | **Seymour Duncan SH-1 '59** |
-| **OPUS-2** | Single Coil | Alnico 5 | **Fender Custom Shop Fat '50s** |
-| **OPUS-59 Classic** | Humbucker | Alnico 5 | **Gibson Custombucker / PAF** |
-| **OPUS-G1 / G2 / G3** | Humbucker | Alnico 5 | **SD Seth Lover / Boutique PAF** |
-| **OPUS-TE / TE-STS** | Telecaster | Alnico 5 | **Fender '51 Nocaster** |
-| **OPUS-M1 / M2 / M3** | Humbucker | Alnico 5 | **Boutique "Modern" PAF** |
+## 💎 OPUS SERIES (Premium Artisan)
+| Model          | Magnet   | DCR (B) | Peak (B) | Treble | Middle | Bass | Clone Target       |
+|:---------------|:---------|:--------|:---------|:-------|:-------|:-----|:-------------------|
+| **OPUS-1** | Alnico 5 | 8.0k    | 7.5 kHz  | 35%    | 33%    | 32%  | SD SH-1 '59        |
+| **OPUS-2** | Alnico 5 | 11.5k   | 5.9 kHz  | 32%    | 34%    | 34%  | Fat '50s Single    |
+| **OPUS-3** | Alnico 5 | 7.2k    | 6.5 kHz  | 37%    | 35%    | 28%  | Mini-Humbucker     |
+| **OPUS-4** | Alnico 5 | 9.2k    | 5.8 kHz  | 31%    | 38%    | 31%  | Burstbucker 3      |
+| **OPUS-G1** | Alnico 5 | 8.0k    | 7.1 kHz  | 35%    | 33%    | 32%  | Seth Lover (PAF)   |
+| **OPUS-G2** | Alnico 4 | 9.0k    | 5.7 kHz  | 33%    | 35%    | 32%  | Balanced Mid-PAF   |
+| **OPUS-G3** | Alnico 2 | 8.4k    | 7.2 kHz  | 34%    | 32%    | 34%  | 50s Sweet/Warm     |
+| **OPUS-M3** | Alnico 5 | 16.1k   | 4.1 kHz  | 30%    | 35%    | 35%  | Modern 8-String    |
 
 ---
 
-<a name="vr"></a>
-## 🕰️ VR & Time Machine Series (Vintage Reflection)
-*Spectrum-analyzed replicas of era-specific historical pickups.*
-
-| Model | Type | Magnet | Counterpart / Clone of |
-| :--- | :--- | :--- | :--- |
-| **TIME MACHINE 57/60/63**| Single Coil | Alnico 5 | **Vintage Era Fender Strats** |
-| **VR-60 Classic** | Humbucker | Alnico 5 | **Gibson '57 Classic** |
-| **VR-2 / VR-3** | Humbucker | Alnico 5/2 | **SD JB/Jazz & APH-1 Slash** |
-| **VR-NITRO** | Humbucker | Alnico 5 | **SD SH-5 Duncan Custom** |
-| **VR-EXTREME** | Humbucker | Alnico 5 | **SD SH-6 Distortion (Passive)** |
-| **VR-P90 / DOG EAR** | P90 | Alnico 5 | **Gibson P-90 Vintage** |
+## 🩸 PLASMA SERIES (X-Series & Modern Metal)
+| Model          | Magnet   | DCR (B) | Peak (B) | Treble | Middle | Bass | Tone Profile       |
+|:---------------|:---------|:--------|:---------|:-------|:-------|:-----|:-------------------|
+| **PLASMA-X1** | Alnico 5 | 14.6k   | 5.7 kHz  | 35%    | 33%    | 32%  | Ultra-Distortion   |
+| **PLASMA-X2** | Alnico 5 | 15.0k   | 5.7 kHz  | 35%    | 33%    | 32%  | High Output Alnico |
+| **PLASMA-X3** | Alnico 5 | 9.0k    | 6.0 kHz  | 34%    | 34%    | 32%  | Modern Rock        |
+| **PLASMA-2** | Alnico 5 | 23.5k   | 3.9 kHz  | 28%    | 40%    | 32%  | High Gain Chug     |
+| **PLASMA-3** | Alnico 5 | 16.7k   | 5.1 kHz  | 32%    | 35%    | 33%  | JB-Style Hot PAF   |
+| **PLASMA-71** | Ceramic  | 17.8k   | 4.3 kHz  | 33%    | 35%    | 32%  | Aggressive 7-Str   |
+| **PLASMA-RS2** | Ceramic  | 13.0k   | 5.3 kHz  | 32%    | 37%    | 31%  | Hot Rails Clone    |
 
 ---
 
-<a name="plasma"></a>
-## 🩸 PLASMA Series (Modern / Metal)
-*Aggressive output with high-inductance coils.*
-
-| Model | Type | Magnet | Counterpart / Clone of |
-| :--- | :--- | :--- | :--- |
-| **PLASMA-X1 / X2 / X3** | Humbucker | Alnico/Ceram | **SD Invader / DiMarzio Super Dist.** |
-| **PLASMA-3** | Humbucker | Alnico 5 | **Seymour Duncan SH-4 JB** |
-| **PLASMA-FH1** | Fat Pole | Ceramic | **DiMarzio Super Distortion** |
-| **PLASMA-RS1 / RS2** | Rail HB | Ceramic | **SD Hot Rails / Cool Rails** |
-| **PLASMA-P90H** | P90-size HB | Ceramic | **High-Output Soapbar Humbucker** |
+## 🦅 CROW SERIES (Signature & Progression)
+| Model          | Magnet   | DCR (B) | Peak (B) | Treble | Middle | Bass | Target / Style     |
+|:---------------|:---------|:--------|:---------|:-------|:-------|:-----|:-------------------|
+| **CROW-STEVE** | Alnico 5 | 12.5k   | 7.0 kHz  | 36%    | 34%    | 30%  | Steve Signature    |
+| **CROW-80** | Alnico 5 | 17.0k   | 5.8 kHz  | 32%    | 35%    | 33%  | Passive-Active Feel|
+| **CROW-90** | Alnico 5 | 16.0k   | 5.2 kHz  | 33%    | 34%    | 33%  | Shred/Metal Solo   |
+| **CROW-i6/i7** | Alnico 5 | 13.8k   | 6.2 kHz  | 34%    | 33%    | 33%  | Progressive Djent  |
 
 ---
 
-<a name="active"></a>
-## 🔋 AH & AS Series (Active)
-*Low-current consumption (90μA) active circuitry.*
-
-| Model | Type | Magnet | Counterpart / Clone of |
-| :--- | :--- | :--- | :--- |
-| **AH-1 / AH-2** | Active HB | Alnico/Ceram | **EMG 85 / EMG 81** |
-| **AH-3 / AH-4** | Active HB | Alnico 5 | **EMG 60 / EMG 57** |
-| **AH-5 (SPECIAL)** | Active HB | Ceramic | **EMG 81-X** |
-| **AS-1 / AS-2** | Active Single | Alnico 5 | **EMG SA / EMG S** |
-| **AH-EXTREME** | Active HB | Ceramic | **Seymour Duncan Blackouts** |
+## 🕰️ VR SERIES (Vintage Reflection)
+| Model          | Magnet   | DCR (B) | Peak (B) | Treble | Middle | Bass | Target / Style     |
+|:---------------|:---------|:--------|:---------|:-------|:-------|:-----|:-------------------|
+| **VR-1** | Alnico 5 | 6.8k    | 7.9 kHz  | 37%    | 33%    | 30%  | '54 Strat Style    |
+| **VR-2** | Alnico 5 | 8.8k    | 6.9 kHz  | 35%    | 33%    | 32%  | Vintage Overdrive  |
+| **VR-3** | Alnico 2 | 8.4k    | 7.2 kHz  | 33%    | 34%    | 33%  | APH-1 (Slash)      |
+| **VR-60 Cl.** | Alnico 5 | 8.0k    | 7.2 kHz  | 33%    | 35%    | 32%  | '57 Classic PAF    |
+| **VR-NITRO** | Alnico 5 | 13.5k   | 5.5 kHz  | 31%    | 37%    | 32%  | Duncan Custom      |
+| **VR-EXTREME** | Ceramic  | 10.0k   | 5.8 kHz  | 34%    | 34%    | 32%  | High Gain Clarity  |
 
 ---
 
-<a name="xt"></a>
-## 🛠️ TESLA-XT SERIES (Value Performance)
-*Secondary brands Kelt, Vega, and Kepler targeting high-value upgrades.*
-
-| Model | Series | Format | Note |
-| :--- | :--- | :--- | :--- |
-| **KELT-2 / 3** | KELT | Humbucker | Traditional Alnico tone profiles. |
-| **KELT-S1 / S2** | KELT | Single | Budget vintage Strat upgrades. |
-| **VEGA-M1 / M2 / M3** | VEGA | Humbucker | Modern voiced ceramic high-gain. |
-| **KEPLER-B1 / B2 / B3** | KEPLER | Bass | Precision and Jazz budget sets. |
-| **KEPLER-SB1 / SB2** | KEPLER | Bass Soapbar | Modern soapbar for 5/6 string. |
+## 🔋 ACTIVE SERIES (AH / AS)
+| Model          | Magnet   | Peak    | Treble | Middle | Bass | Notes                |
+|:---------------|:---------|:--------|:-------|:-------|:-----|:---------------------|
+| **AH-1** | Alnico 5 | 3.5 kHz | 33%    | 34%    | 33%  | EMG 85 Style         |
+| **AH-2** | Ceramic  | 2.6 kHz | 34%    | 34%    | 33%  | EMG 81 Style         |
+| **AH-5 (Spec)**| Alnico 5 | 8.6 kHz | 40%    | 35%    | 25%  | Blistering Treble    |
+| **AH-81** | Ceramic  | 3.1 kHz | 34%    | 34%    | 32%  | 8-String Aggression  |
 
 ---
 
-<a name="bass"></a>
-## 🎸 BASS Series (Corona & VR-Bass)
-| Model | Type | Counterpart / Clone of |
-| :--- | :--- | :--- |
-| **VR-B1 / B2 / B3** | J/P Bass | **Fender 60s/70s Jazz & Precision** |
-| **VR-MM4 / MM5** | Musicman | **MusicMan Stingray** |
-| **CORONA-B1 / B2 / B3** | Bass HB | **Bartolini Modern Soapbar** |
-| **CORONA-4SC / 5SC** | Single Coil | **Aguilar DCB** |
-| **CORONA-76SM** | Soapbar | **EMG 40/45 Series** |
+## 🎸 BASS SERIES (Corona & VR)
+| Model          | Magnet   | DCR (B) | Peak (B) | Treble | Middle | Bass | Tone Profile       |
+|:---------------|:---------|:--------|:---------|:-------|:-------|:-----|:-------------------|
+| **VR-B3** (P)  | Alnico 5 | 11.2k   | 9.0 kHz  | 30%    | 35%    | 35%  | Precision Thump    |
+| **VR-B4** (J)  | Alnico 5 | 9.0k    | 5.8 kHz  | 33%    | 35%    | 32%  | High Output Jazz   |
+| **CORONA-B1** | Alnico 5 | 7.6k    | 6.8 kHz  | 35%    | 33%    | 32%  | Jazz Soapbar       |
+| **CORONA-76SM**| Alnico 5 | 16.6k   | 4.1 kHz  | 32%    | 35%    | 33%  | Modern Dual-Coil   |
 
 ---
 
-<a name="wiring"></a>
-## 🛠️ Technical Reference: Wiring
-Tesla utilizes a proprietary color code. **Do not use Seymour Duncan maps.**
-
-* **RED:** Hot (Signal Output)
-* **WHITE:** North Finish (Link 1)
-* **BLACK:** South Finish (Link 2)
-* **GREEN:** Ground (Cold)
-* **BARE:** Shield (Ground)
-
-[⬆ Back to Top](#top)
+## 🛠️ Technical Wiring
+- **RED:** Hot Output
+- **WHITE / BLACK:** Series Link
+- **GREEN / BARE:** Ground
