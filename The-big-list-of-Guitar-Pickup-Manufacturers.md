@@ -1,5 +1,9 @@
 # 🌍 The Complete World Winders Master Database
 
+Credits to https://www.axefiles.com/Resources/world-winders-yellow-pages.html
+
+I do not own anything or any info on this page, this is a raw copy for personal purposes.
+
 <a name="top"></a>
 
 ### 💰 Price Rating Key
